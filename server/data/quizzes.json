@@ -1,0 +1,99 @@
+[
+  {
+    "id": "4beb3194-6ee3-434d-a818-fdfb0d7fb819",
+    "code": "39FD14",
+    "name": "KAFANA",
+    "userId": "087152af-f1c5-4175-969f-4c5c54718075",
+    "rounds": [
+      {
+        "id": "9a38afe4-fa51-4cd9-ad5b-e4247e55a0c6",
+        "name": "Opsta kultura",
+        "questions": [
+          {
+            "id": "bb805934-7007-4e7c-9ace-4b10e7d8d90e",
+            "text": "Ko je na slici ?",
+            "correctAnswers": [
+              "Ivo andric"
+            ],
+            "points": 1,
+            "timeLimit": 30,
+            "mediaType": null,
+            "mediaUrl": null
+          },
+          {
+            "id": "bc5ab2b1-851b-44df-bc4e-518995fd83d9",
+            "text": "Najbolji kosarkas na svetu?",
+            "correctAnswers": [
+              "nikola jokic"
+            ],
+            "points": 1,
+            "timeLimit": 30,
+            "mediaType": null,
+            "mediaUrl": null
+          }
+        ]
+      },
+      {
+        "id": "700ff5f7-c96a-4685-b729-157c26f7a69c",
+        "name": "ub",
+        "questions": [
+          {
+            "id": "539ba410-b22c-4d6e-bcdf-7019bbe23b93",
+            "text": "ko je tulja",
+            "correctAnswers": [
+              "cvecar"
+            ],
+            "points": 1,
+            "timeLimit": 3,
+            "mediaType": null,
+            "mediaUrl": null,
+            "allowPartialScore": false
+          }
+        ]
+      }
+    ],
+    "createdAt": "2025-12-29T09:33:05.325Z",
+    "updatedAt": "2025-12-29T13:01:56.200Z"
+  },
+  {
+    "id": "13ddef0d-d905-479c-b502-10fb6df0cb6f",
+    "code": "78F0D6",
+    "name": "Subota",
+    "userId": "087152af-f1c5-4175-969f-4c5c54718075",
+    "rounds": [
+      {
+        "id": "aa0400cd-cccf-4f55-a36e-357da4d65049",
+        "name": "slike",
+        "questions": [
+          {
+            "id": "9c075b97-8489-405b-9560-798406b203af",
+            "text": "ko je na slici?",
+            "correctAnswers": [
+              "Ivo andric"
+            ],
+            "points": 1,
+            "timeLimit": 30,
+            "mediaType": "image",
+            "mediaUrl": "http://localhost:3003/uploads/71a6f16b-d4a9-4453-ad15-d8e5fcc713dd.webp",
+            "allowPartialScore": false
+          },
+          {
+            "id": "2b0ebd0a-3d9c-4f3d-9f45-7d2a1e485a48",
+            "text": "dva dela ive andrica ",
+            "correctAnswers": [
+              "na drini cuprija",
+              "mostovi"
+            ],
+            "points": 1,
+            "timeLimit": 12,
+            "mediaType": null,
+            "mediaUrl": null,
+            "allowPartialScore": true
+          }
+        ]
+      }
+    ],
+    "createdAt": "2025-12-29T10:02:32.730Z",
+    "updatedAt": "2025-12-29T12:36:28.610Z"
+  }
+]
